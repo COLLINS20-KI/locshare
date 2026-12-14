@@ -1,0 +1,14 @@
+{
+  "folders": [
+    { "name": "⚙️ Backend", "path": "backend" },
+    { "name": "🖥️ Frontend", "path": "frontend" }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/*.db": true,
+      "**/*.db-shm": true,
+      "**/*.db-wal": true
+    }
+  }
+}
