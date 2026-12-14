@@ -1,0 +1,4 @@
+node_modules/
+locshare.db
+locshare.db-shm
+locshare.db-wal
